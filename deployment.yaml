@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: myapp
-          image: phd0801/cicd-last
+          image: phd0801/cicd-last:10
           ports:
             - containerPort: 8080
               protocol: TCP
